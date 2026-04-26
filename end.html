@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exit - Alfred</title>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+    background: url("image10.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    color: white;
+}
+
+/* Dark overlay */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: -1;
+}
+
+/* Container */
+.container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Alfred layout */
+.alfred-box {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+/* Alfred image */
+.alfred-box img {
+    width: 220px;
+    border-radius: 15px;
+}
+
+/* Speech bubble */
+.bubble {
+    max-width: 420px;
+    padding: 18px;
+
+    background: rgba(255,255,255,0.15);
+    border-radius: 15px;
+
+    backdrop-filter: blur(8px);
+    line-height: 1.5;
+}
+
+/* Exit button */
+.exit-btn {
+    margin-top: 15px;
+    padding: 12px 20px;
+
+    background: #ff5e57;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.exit-btn:hover {
+    background: #e04842;
+    transform: scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="alfred-box">
+
+        <img src="Guide.png" alt="Alfred">
+
+        <div class="bubble">
+            Thank you for visiting.<br><br>
+
+            Our journey through the museum has come to an end, but knowledge is something you will carry with you beyond these walls.<br><br>
+
+            I hope you enjoyed exploring the history of technology as much as I enjoyed guiding you.<br><br>
+
+            The doors are just ahead… I will walk you out.<br><br>
+
+            Take care, and remember — curiosity is the beginning of every great discovery.<br><br>
+
+            Goodbye for now…<br>
+            …and do visit again soon.<br><br>
+
+            <a href="exit.html">
+                <button class="exit-btn">🚪 Exit Museum</button>
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
